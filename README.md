@@ -1,6 +1,6 @@
 # Student Club App
 
-This is a Flutter app for club discovery and enrollment.
+This is a Flutter meets all the basic requirements as per the tasksheet
 
 ## Features
 - Search clubs
