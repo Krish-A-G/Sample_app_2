@@ -35,11 +35,11 @@ class Home extends StatefulWidget {
 class _HomeState extends State<Home> {
   List<Club> clubs = [
     Club("Tech Club", "Coding and AI projects", "Tech",
-        "https://cdn-icons-png.flaticon.com/512/2721/2721297.png"),
+        "assets/images/tech.png"),
     Club("Art Club", "Drawing and creativity", "Arts",
-        "https://cdn-icons-png.flaticon.com/512/686/686589.png"),
+        "assets/images/art.png"),
     Club("Sports Club", "Games and fitness", "Sports",
-        "https://cdn-icons-png.flaticon.com/512/857/857455.png"),
+        "assets/images/sports.png"),
   ];
 
   String search = "";
@@ -86,7 +86,7 @@ class _HomeState extends State<Home> {
                   child: Column(
                     mainAxisAlignment: MainAxisAlignment.center,
                     children: [
-                      Image.network(c.logo, height: 60),
+                      Image.asset(c.logo, height: 60),
                       const SizedBox(height: 8),
                       Text(c.name),
                       Text(c.type),
