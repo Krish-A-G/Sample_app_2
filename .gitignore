@@ -11,6 +11,10 @@
 .svn/
 .swiftpm/
 migrate_working_dir/
+build/
+android/app/build/
+.dart_tool/
+.gradle/
 
 # IntelliJ related
 *.iml
